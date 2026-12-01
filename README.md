@@ -14,6 +14,10 @@
 
 [**Download patch**](patches/SLES-54172_627B8252.pnach) · [Illustrated installation](docs/INSTALLATION.md#english) · [Technical notes](docs/TECHNICAL.md) · [Compatibility](docs/COMPATIBILITY.md) · [Changelog](CHANGELOG.md) · [Visual comparisons](#visual-comparisons)
 
+## Enhanced & Reimagined — HD texture pack
+
+The texture restoration project has reached **World Expansion VI v1.0 RC1** (370 expected replacement PNGs). A first public beta, **v1.0-beta.1**, is being prepared; the archive is not yet available. [Read the texture pack guide, scope, installation and limitations](docs/TEXTURE-PACK.md#english). [Releases](https://github.com/farmarcs/Garfield2-Enhanced/releases).
+
 ## No Bloom — Experimental v0.1
 
 The No Bloom patch disables the targeted bloom effect, reducing distracting halos and apparent ghosting seen in the scenes tested by the project author. No gameplay issues were reported during those tests; other glow effects may be affected. This is an experimental patch, not an exhaustive compatibility guarantee.
