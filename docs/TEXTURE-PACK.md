@@ -4,7 +4,9 @@
 
 ## English
 
-**World Expansion VI — v1.0-beta.1 (planned first public texture release).** Distribution is pending package verification and review of third-party rights. This page does not announce an available download.
+**World Expansion VI — v1.0-beta.1 (first public texture pre-release, December 1, 2026).**
+
+[Download texture pack](https://github.com/farmarcs/Garfield2-Enhanced/releases/download/v1.0-beta.1/Garfield2-Enhanced-Reimagined-v1.0-beta.1-SLES-54172.zip) · [Release notes](https://github.com/farmarcs/Garfield2-Enhanced/releases/tag/v1.0-beta.1) · [SHA-256 checksum](https://github.com/farmarcs/Garfield2-Enhanced/releases/download/v1.0-beta.1/SHA256SUMS.txt)
 
 | Target | Value |
 | --- | --- |
@@ -27,7 +29,7 @@ The restoration prioritizes original identity, composition, atlas boundaries, tr
 - Interface work remains provisional; no promise of full HD coverage or compatibility with other serials, regions, or emulators.
 - No Bloom is optional and separate. No official PCSX2 or RetroAchievements endorsement or Hardcore eligibility is claimed.
 
-### Installation (once a release is available)
+### Installation
 
 1. Own a lawful copy of the matching PS2 game and confirm serial and CRC in PCSX2.
 2. Download the texture archive and its SHA-256 checksum from the release. Check the hash before extraction.
@@ -40,11 +42,13 @@ The [No Bloom patch](../README.md) has its own installation and rollback instruc
 
 ### Rights
 
-Independent fan project maintained by farmarcs. No game ISO, BIOS, original executable, original dumps or model weights are included in the intended texture archive. Reconstructed game textures may still be derivative works; no third-party rights are granted. Distribution is conditional on having appropriate permission or another valid legal basis, and on applicable model/output terms. MIT covers original patch code and original written documentation only, not the game art or reconstructed game textures. See [NOTICE](../NOTICE.md).
+Independent fan project maintained by farmarcs. No game ISO, BIOS, original executable, original dumps or model weights are included in the texture archive. Reconstructed game textures may still be derivative works; no third-party rights are granted. Distribution remains subject to applicable third-party rights and model/output terms; no authorization by the game rights holders is claimed. MIT covers original patch code and original written documentation only, not the game art or reconstructed game textures. See [NOTICE](../NOTICE.md).
 
 ## Português (Brasil)
 
-**World Expansion VI — v1.0-beta.1 (primeira edição pública de texturas planejada).** A distribuição depende da verificação do pacote e da revisão dos direitos de terceiros. Esta página não anuncia download disponível.
+**World Expansion VI — v1.0-beta.1 (primeira edição pública de texturas, pré-lançamento de 1º de dezembro de 2026).**
+
+[Baixar pacote de texturas](https://github.com/farmarcs/Garfield2-Enhanced/releases/download/v1.0-beta.1/Garfield2-Enhanced-Reimagined-v1.0-beta.1-SLES-54172.zip) · [Notas de lançamento](https://github.com/farmarcs/Garfield2-Enhanced/releases/tag/v1.0-beta.1) · [Checksum SHA-256](https://github.com/farmarcs/Garfield2-Enhanced/releases/download/v1.0-beta.1/SHA256SUMS.txt)
 
 | Alvo | Valor |
 | --- | --- |
@@ -67,7 +71,7 @@ A restauração prioriza identidade original, composição, limites de atlas, tr
 - Interface provisória; não há garantia de cobertura HD integral ou suporte a outros seriais, regiões ou emuladores.
 - No Bloom é opcional e separado. Não há endosso oficial do PCSX2 ou RetroAchievements nem garantia de elegibilidade Hardcore.
 
-### Instalação (quando houver release disponível)
+### Instalação
 
 1. Tenha uma cópia legítima do jogo PS2 correspondente e confirme serial e CRC no PCSX2.
 2. Baixe o ZIP de texturas e seu checksum SHA-256 pela release. Confira o hash antes de extrair.
@@ -80,4 +84,4 @@ O [patch No Bloom](../README.pt-BR.md) possui instruções próprias. Não combi
 
 ### Direitos
 
-Projeto independente de fã mantido por farmarcs. O pacote de texturas previsto não contém ISO, BIOS, executável original, dumps originais ou pesos de modelos. Texturas reconstruídas ainda podem constituir obras derivadas; não se concede direito sobre material de terceiros. A distribuição depende de autorização adequada ou outra base legal válida e dos termos aplicáveis aos modelos e suas saídas. A MIT abrange apenas o código original do patch e a documentação textual original, não a arte do jogo nem as texturas reconstruídas. Consulte [NOTICE](../NOTICE.md).
+Projeto independente de fã mantido por farmarcs. O pacote de texturas não contém ISO, BIOS, executável original, dumps originais ou pesos de modelos. Texturas reconstruídas ainda podem constituir obras derivadas; não se concede direito sobre material de terceiros. A distribuição permanece sujeita aos direitos de terceiros e aos termos aplicáveis aos modelos e suas saídas; não se declara autorização dos titulares do jogo. A MIT abrange apenas o código original do patch e a documentação textual original, não a arte do jogo nem as texturas reconstruídas. Consulte [NOTICE](../NOTICE.md).
