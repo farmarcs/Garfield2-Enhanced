@@ -10,13 +10,17 @@
 
 ![Licença](https://img.shields.io/badge/licença-MIT-green?style=flat-square)
 
-**Patch independente No Bloom para Garfield 2 de PlayStation 2, desenvolvido para o PCSX2.**
+**Projeto independente de aprimoramento gráfico de Garfield 2 para PlayStation 2, desenvolvido para o PCSX2. Inclui um pacote de texturas HD e o patch opcional No Bloom.**
 
 [**Baixar patch**](patches/SLES-54172_627B8252.pnach) · [Tutorial ilustrado](docs/INSTALLATION.md#português-brasil) · [Notas técnicas](docs/TECHNICAL.md) · [Compatibilidade](docs/COMPATIBILITY.md) · [Histórico](CHANGELOG.md) · [Comparações visuais](#comparações-visuais)
 
 ## Enhanced & Reimagined — Pacote de texturas HD
 
-O projeto de restauração de texturas chegou à **World Expansion VI v1.0 RC1** (370 PNGs de replacement esperados). A primeira beta pública, **v1.0-beta.1**, está em preparação; o ZIP ainda não está disponível. [Leia o guia do pacote, escopo, instalação e limitações](docs/TEXTURE-PACK.md#português-brasil). [Releases](https://github.com/farmarcs/Garfield2-Enhanced/releases).
+**World Expansion VI — v1.0-beta.1** já está disponível como pré-lançamento público. O pacote contém 370 PNGs de substituição verificados (411,8 MB), produzidos com reconstrução neural e técnicas especializadas de restauração para preservar a identidade artística do jogo.
+
+[**Baixar pacote de texturas HD**](https://github.com/farmarcs/Garfield2-Enhanced/releases/download/v1.0-beta.1/Garfield2-Enhanced-Reimagined-v1.0-beta.1-SLES-54172.zip) · [Notas de lançamento](https://github.com/farmarcs/Garfield2-Enhanced/releases/tag/v1.0-beta.1) · [Checksum SHA-256](https://github.com/farmarcs/Garfield2-Enhanced/releases/download/v1.0-beta.1/SHA256SUMS.txt) · [Guia de instalação e limitações](docs/TEXTURE-PACK.md#portugu%C3%AAs-brasil)
+
+Para a edição europeia de PS2 (SLES-54172, CRC 627B8252). O No Bloom é opcional e distribuído separadamente.
 
 ## No Bloom — Experimental v0.1
 
@@ -76,8 +80,8 @@ Não há homologação oficial pelo PCSX2 ou RetroAchievements. Não utilize pat
 
 ## Créditos
 
-Mantenedor: **farmarcs**. Autoria registrada no PNACH: **Garfield2 Lab (analise experimental)**. Projeto independente, sem distribuição de ISO, BIOS, executável original ou recursos extraídos do jogo.
+Mantenedor: **farmarcs**. Autoria registrada no PNACH: **Garfield2 Lab (analise experimental)**. Projeto independente, sem distribuição de ISO, BIOS, executável original ou dumps de texturas não modificados. As texturas reconstruídas estão sujeitas aos direitos de terceiros.
 
 ## Licença
 
-O código original do patch e a documentação textual original estão disponíveis sob a [licença MIT](LICENSE). Consulte o [escopo da licença e os avisos sobre terceiros](NOTICE.md#português-brasil). Capturas de tela, banner e propriedade intelectual de terceiros estão excluídos da concessão MIT.
+O código original do patch e a documentação textual original estão disponíveis sob a [licença MIT](LICENSE). Consulte o [escopo da licença e os avisos sobre terceiros](NOTICE.md#português-brasil). Capturas de tela, banner, texturas reconstruídas e propriedade intelectual de terceiros estão excluídos da concessão MIT.
