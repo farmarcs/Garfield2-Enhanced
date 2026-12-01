@@ -15,3 +15,9 @@ A [licença MIT](LICENSE) aplica-se ao código original do patch e à documenta�
 A propriedade intelectual de terceiros não é licenciada por este projeto. Garfield, Garfield 2, imagens do jogo, personagens, logotipos, marcas e o software e elementos da interface do PCSX2 permanecem sujeitos aos direitos e às licenças aplicáveis de seus respectivos titulares. As capturas de gameplay e as capturas anotadas de interface contêm material de terceiros e estão excluídas da concessão MIT. O banner do projeto também está excluído dessa concessão. Não se presume autorização para reutilizar material de terceiros.
 
 Este é um projeto independente e não oficial de fã, sem afiliação ou endosso dos titulares do jogo, do PCSX2 ou do RetroAchievements. A licença MIT não estabelece compatibilidade nem elegibilidade para conquistas.
+
+## Texture pack / Pacote de texturas
+
+The proposed reconstructed game texture pack is expressly outside the MIT grant. Its distribution requires appropriate rights or another valid legal basis and compliance with applicable model/output terms. The documentation is not a declaration of permission to distribute derivative game art.
+
+O pacote proposto de texturas reconstruídas está expressamente fora da concessão MIT. Sua distribuição exige direitos adequados ou outra base legal válida e cumprimento dos termos aplicáveis aos modelos e suas saídas. A documentação não declara autorização de distribuição de arte derivada do jogo.
