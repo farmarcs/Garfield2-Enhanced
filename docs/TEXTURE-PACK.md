@@ -18,7 +18,7 @@
 
 4,534 catalogued textures; 368 selected world reconstructions (363 accepted as a group without specific outstanding reservations and five provisional skies); 16 historical provisional interface entries; 4,150 preserved original entries. The installed VI manifest expects 370 replacement PNGs, including two menu files. These are different counts: catalogue entries are not the number of files in the package. The author completed the main game at 100%; this is not proof of exhaustive texture coverage. The local preflight reported 370/370 expected hashes and no replacements for the 4,150 reserved names.
 
-The restoration prioritizes original identity, composition, atlas boundaries, transparency, and continuity. Selected textures use neural reconstruction (including SeedVR2), residual detail or specialized alpha and seamless treatments. Many originals are deliberately preserved.
+The restoration prioritizes original identity, composition, atlas boundaries, transparency, and continuity. Selected textures use neural reconstruction, residual detail or specialized alpha and seamless treatments. Many originals are deliberately preserved.
 
 ### Known limitations
 
@@ -58,7 +58,7 @@ Independent fan project maintained by farmarcs. No game ISO, BIOS, original exec
 
 4.534 texturas catalogadas; 368 reconstruções de mundo selecionadas (363 aceitas em conjunto sem ressalvas específicas pendentes e cinco céus provisórios); 16 entradas históricas de interface provisória; 4.150 entradas originais preservadas. O manifesto VI instalado prevê 370 PNGs de replacement, incluindo dois arquivos de menu. Os números do catálogo e do pacote não são equivalentes. O autor concluiu 100% do jogo principal, sem comprovar cobertura integral de texturas. O preflight local informou 370/370 hashes e nenhum replacement para os 4.150 nomes reservados.
 
-A restauração prioriza identidade original, composição, limites de atlas, transparência e continuidade. Foram utilizados métodos de reconstrução neural (incluindo SeedVR2), detalhes residuais e tratamentos especializados de alfa e repetição. Muitos originais foram preservados deliberadamente.
+A restauração prioriza identidade original, composição, limites de atlas, transparência e continuidade. Foram utilizados métodos de reconstrução neural, detalhes residuais e tratamentos especializados de alfa e repetição. Muitos originais foram preservados deliberadamente.
 
 ### Limitações conhecidas
 
