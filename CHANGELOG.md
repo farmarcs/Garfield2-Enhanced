@@ -1,11 +1,11 @@
 # Changelog / Histórico
 
-## v1.0-beta.1 — World Expansion VI (texture release preparation)
+## v1.0-beta.1 — World Expansion VI (2026-12-01; public pre-release)
 
-- Bilingual texture pack documentation added; package download is not yet available.
+- Bilingual texture pack documentation and [public pre-release](https://github.com/farmarcs/Garfield2-Enhanced/releases/tag/v1.0-beta.1) available. The ZIP contains 370 verified replacement PNGs (411.8 MB).
 - Based on World Expansion VI RC1, with 370 expected replacement PNGs verified in the author's local preflight.
 - 368 selected world reconstructions, including five provisional skies; two menu files in the manifest. Nightmare capture and global refinement remain pending.
-- No Bloom remains a separate optional patch. Public texture distribution is pending package and rights review.
+- No Bloom remains a separate optional patch. Third-party rights and applicable model/output terms remain relevant; no official endorsement or rights-holder authorization is claimed.
 
 ## v0.1 — No Bloom (experimental; repository preparation)
 
@@ -19,4 +19,4 @@
 - MIT license adopted for original patch code and original written documentation; third-party material, screenshots and banner excluded from the grant.
 - Broader compatibility tests and official publication remain pending.
 
-No other gameplay or graphical modifications are bundled.
+No other gameplay or graphical modifications are bundled in the No Bloom patch.
