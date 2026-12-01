@@ -10,13 +10,17 @@
 
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
-**Unofficial No Bloom patch for Garfield 2 on PlayStation 2, designed for PCSX2.**
+**Independent graphical enhancement project for Garfield 2 on PlayStation 2, designed for PCSX2. Includes an HD texture pack and the optional No Bloom patch.**
 
 [**Download patch**](patches/SLES-54172_627B8252.pnach) · [Illustrated installation](docs/INSTALLATION.md#english) · [Technical notes](docs/TECHNICAL.md) · [Compatibility](docs/COMPATIBILITY.md) · [Changelog](CHANGELOG.md) · [Visual comparisons](#visual-comparisons)
 
 ## Enhanced & Reimagined — HD texture pack
 
-The texture restoration project has reached **World Expansion VI v1.0 RC1** (370 expected replacement PNGs). A first public beta, **v1.0-beta.1**, is being prepared; the archive is not yet available. [Read the texture pack guide, scope, installation and limitations](docs/TEXTURE-PACK.md#english). [Releases](https://github.com/farmarcs/Garfield2-Enhanced/releases).
+**World Expansion VI — v1.0-beta.1** is now available as a public pre-release. The pack contains 370 verified replacement PNGs (411.8 MB), created using neural reconstruction and specialized restoration techniques to preserve the game's artistic identity.
+
+[**Download HD texture pack**](https://github.com/farmarcs/Garfield2-Enhanced/releases/download/v1.0-beta.1/Garfield2-Enhanced-Reimagined-v1.0-beta.1-SLES-54172.zip) · [Release notes](https://github.com/farmarcs/Garfield2-Enhanced/releases/tag/v1.0-beta.1) · [SHA-256 checksum](https://github.com/farmarcs/Garfield2-Enhanced/releases/download/v1.0-beta.1/SHA256SUMS.txt) · [Installation guide and known limitations](docs/TEXTURE-PACK.md#english)
+
+For the European PS2 edition (SLES-54172, CRC 627B8252). No Bloom is optional and distributed separately.
 
 ## No Bloom — Experimental v0.1
 
@@ -76,10 +80,10 @@ This project has not received official approval from RetroAchievements or PCSX2.
 
 ## Feedback and credits
 
-Project maintainer: **farmarcs**. Original PNACH credit: **Garfield2 Lab (analise experimental)**. Report reproducible issues through GitHub Issues when the repository becomes public; include your PCSX2 version, renderer, serial/CRC, enabled patches and steps to reproduce.
+Project maintainer: **farmarcs**. Original PNACH credit: **Garfield2 Lab (analise experimental)**. Report reproducible issues through GitHub Issues; include your PCSX2 version, renderer, serial/CRC, enabled patches and steps to reproduce.
 
-Independent fan project. No game ISO, BIOS, original executable or extracted game assets are distributed.
+Independent fan project. No game ISO, BIOS, original executable or unmodified texture dumps are distributed. Reconstructed game textures are subject to third-party rights.
 
 ## License
 
-Original patch code and original written documentation are available under the [MIT License](LICENSE). See [license scope and third-party notices](NOTICE.md). Screenshots, banner and third-party intellectual property are excluded from the MIT grant.
+Original patch code and original written documentation are available under the [MIT License](LICENSE). See [license scope and third-party notices](NOTICE.md). Screenshots, banner, reconstructed game textures and third-party intellectual property are excluded from the MIT grant.
